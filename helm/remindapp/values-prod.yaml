@@ -1,7 +1,7 @@
 # Production environment overrides
 image:
   repository: quay.io/wire/remind-app
-  tag: "sha-51550e1"
+  tag: "sha-455c1a4"
 env:
 - name: DB_USER
   value: "remind-app-user"
